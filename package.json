@@ -1,0 +1,42 @@
+{
+  "name": "x-posting-bot",
+  "version": "1.0.0",
+  "description": "AI-powered X (Twitter) posting bot with multi-agent architecture and Qwen AI integration",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test tests/*.test.js",
+    "lint": "eslint src/",
+    "agent:content": "node src/agents/content-generator.js",
+    "agent:scheduler": "node src/agents/scheduler.js",
+    "agent:poster": "node src/agents/x-poster.js",
+    "generate:ai": "node src/scripts/generate-ai-content.js"
+  },
+  "keywords": [
+    "twitter",
+    "x-api",
+    "bot",
+    "agent",
+    "social-media",
+    "automation",
+    "qwen",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "twitter-api-v2": "^1.17.2",
+    "node-cron": "^3.0.3",
+    "dotenv": "^16.4.5",
+    "node-telegram-bot-api": "^0.66.0",
+    "axios": "^1.6.8",
+    "winston": "^3.13.0",
+    "@anthropic-ai/sdk": "^0.30.0",
+    "openai": "^4.28.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0"
+  }
+}
